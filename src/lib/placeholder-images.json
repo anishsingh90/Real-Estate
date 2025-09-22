@@ -1,3 +1,107 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "property-1",
+      "description": "Modern home exterior with pool",
+      "imageUrl": "https://picsum.photos/seed/prop1/600/400",
+      "imageHint": "modern house"
+    },
+    {
+      "id": "property-2",
+      "description": "Cozy suburban house with a lawn",
+      "imageUrl": "https://picsum.photos/seed/prop2/600/400",
+      "imageHint": "suburban house"
+    },
+    {
+      "id": "property-3",
+      "description": "Luxury downtown apartment with city view",
+      "imageUrl": "https://picsum.photos/seed/prop3/600/400",
+      "imageHint": "luxury apartment"
+    },
+    {
+      "id": "property-4",
+      "description": "Spacious family home with a large backyard",
+      "imageUrl": "https://picsum.photos/seed/prop4/600/400",
+      "imageHint": "family home"
+    },
+    {
+      "id": "property-5",
+      "description": "Chic urban loft with industrial design",
+      "imageUrl": "https://picsum.photos/seed/prop5/600/400",
+      "imageHint": "urban loft"
+    },
+    {
+      "id": "property-6",
+      "description": "Quaint cottage in the countryside",
+      "imageUrl": "https://picsum.photos/seed/prop6/600/400",
+      "imageHint": "country cottage"
+    },
+    {
+      "id": "property-7",
+      "description": "Beachfront villa with ocean views",
+      "imageUrl": "https://picsum.photos/seed/prop7/600/400",
+      "imageHint": "beachfront villa"
+    },
+    {
+      "id": "property-8",
+      "description": "Mountain cabin surrounded by forest",
+      "imageUrl": "https://picsum.photos/seed/prop8/600/400",
+      "imageHint": "mountain cabin"
+    },
+    {
+      "id": "property-9",
+      "description": "Sleek minimalist condo",
+      "imageUrl": "https://picsum.photos/seed/prop9/600/400",
+      "imageHint": "minimalist condo"
+    },
+    {
+      "id": "property-10",
+      "description": "Historic townhouse in a city center",
+      "imageUrl": "https://picsum.photos/seed/prop10/600/400",
+      "imageHint": "historic townhouse"
+    },
+    {
+      "id": "property-11",
+      "description": "Ranch-style house with open land",
+      "imageUrl": "https://picsum.photos/seed/prop11/600/400",
+      "imageHint": "ranch house"
+    },
+    {
+      "id": "property-12",
+      "description": "Penthouse suite with rooftop terrace",
+      "imageUrl": "https://picsum.photos/seed/prop12/600/400",
+      "imageHint": "luxury penthouse"
+    },
+    {
+      "id": "user-1",
+      "description": "Profile picture of a smiling woman",
+      "imageUrl": "https://picsum.photos/seed/user1/100/100",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "user-2",
+      "description": "Profile picture of a man with glasses",
+      "imageUrl": "https://picsum.photos/seed/user2/100/100",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "user-3",
+      "description": "Profile picture of a person outdoors",
+      "imageUrl": "https://picsum.photos/seed/user3/100/100",
+      "imageHint": "person nature"
+    },
+    {
+      "id": "user-4",
+      "description": "Profile picture of a woman in a cityscape",
+      "imageUrl": "https://picsum.photos/seed/user4/100/100",
+      "imageHint": "woman city"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "A city map view",
+      "imageUrl": "https://picsum.photos/seed/map/1200/800",
+      "imageHint": "city map"
+    }
+  ]
 }
